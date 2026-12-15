@@ -136,9 +136,9 @@ Sign up now to get started!`
         response: `**Account Help:**
 
 • **Create account** - Click "Get Started Free" or "Sign Up"
-• **Login** - Use your username and password
+• **Log in** - Enter your email and we send you a one-time code
 • **Demo mode** - Click "Try Demo" to explore without signing up
-• **Forgot password** - Data is stored locally, use "Reset App"
+• **No password** - There is nothing to forget. Your data is stored in this browser
 
 Your data is stored in your browser's localStorage.`
       },

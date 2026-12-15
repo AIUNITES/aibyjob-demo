@@ -34,7 +34,6 @@ const Storage = {
           username: admin.username,
           displayName: admin.displayName,
           email: admin.email,
-          password: admin.password,
           isAdmin: true,
           createdAt: new Date().toISOString(),
           settings: {}
@@ -50,7 +49,6 @@ const Storage = {
           username: demo.username,
           displayName: demo.displayName,
           email: demo.email,
-          password: demo.password,
           isAdmin: false,
           createdAt: new Date().toISOString(),
           settings: {}
@@ -133,7 +131,6 @@ const Storage = {
       username: username,
       displayName: userData.displayName,
       email: userData.email || '',
-      passwordHash: userData.passwordHash, // set by Auth.signup after hashing
       isAdmin: userData.isAdmin || false,
       createdAt: new Date().toISOString(),
       settings: {}

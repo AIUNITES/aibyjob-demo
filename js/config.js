@@ -24,14 +24,12 @@ const APP_CONFIG = {
   // ============================================
   defaultAdmin: {
     username: 'admin',
-    password: 'admin123',
     displayName: 'Admin',
     email: 'admin@aibyjob.com',
     isAdmin: true
   },
   defaultDemo: {
     username: 'demo',
-    password: 'demo123',
     displayName: 'Demo User',
     email: 'demo@aibyjob.com',
     isAdmin: false
@@ -217,7 +215,6 @@ const APP_CONFIG = {
   
   defaultDemo: {
     username: 'demo',
-    password: 'demo',
     displayName: 'Demo User',
     email: 'demo@aibyjob.com',
     isAdmin: false
